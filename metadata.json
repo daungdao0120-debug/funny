@@ -1,0 +1,7 @@
+{
+  "name": "English Buddy for P.1",
+  "description": "An interactive and visually engaging English learning application for Grade 1 students, featuring 50 core vocabulary words with AI-generated audio and illustrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
